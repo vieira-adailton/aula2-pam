@@ -1,3 +1,4 @@
+/*
 var nome = "texto";
 let idade = 123
 const documento = 456789;
@@ -28,7 +29,7 @@ switch(idade){
     default:
         console.log("Impossível definir sua classificação");
         break
-}
+}*/
 
 /* Tipos primitivos de dados
 string 
@@ -42,4 +43,35 @@ Paradigma de programação - uma maneira de traduzir o mundo real para a linguag
 a objetos -
 de função
 imperativo - dá ordens para a máquina realizar processos
+----------------------------------------
+EXERCICIO
+-------------------------------------------
+1 - Dada as variaveis x = 1 e y = 5, faça um algoritmo em JS que inverta os valores, ou seja, no fim, x deve ficar ocm 5 e y com 1;
+
+2 - Um triângulo possui 3 lados, faça um algoritmo que indique se um triângulo é equilátero, isósceles ou escaleno;
 */
+
+//Exercicio 1
+let x = 1;
+let y = 5;
+console.log(`X=${x} e Y=${y}`)
+
+if(x == 1 && y == 5) {
+    x = 5;
+    y = 1;
+    console.log(`O valor de x é: ${x} e o de y é: ${y}`);
+}
+
+//Exercicio 2
+let lado1 = 5
+let lado2 = 5
+let lado3 = 5
+
+if(lado1 == lado2 && lado2 == lado3 && lado3 == lado1){
+    console.log("O triângulo é equilátero")
+} else if(lado1 != lado2 && lado2 != lado3 && lado3 != lado1){
+    console.log("O triângulo é escaleno")
+} else{
+    console.log("O triângulo é isósceles")
+}
+
