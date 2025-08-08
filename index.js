@@ -97,3 +97,14 @@ for(count = 0; count < 10; count++){
 }
 */
 
+//Exercício 3 - Monte um algoritmo que calcule a tabuada do 1 ao 10, utilizando algum dos laços de repetição apresentados.
+
+for(let count = 0; count <= 10; count++){
+    for(let count1 = 0; count1 <= 10; count1++){
+        console.log(count + " x " + count1 + " = ")
+        let x = count
+        let y = count1
+        let resultado = x * y
+        console.log(resultado)
+    }
+}
