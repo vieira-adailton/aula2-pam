@@ -52,6 +52,8 @@ EXERCICIO
 */
 
 //Exercicio 1
+
+/*
 let x = 1;
 let y = 5;
 console.log(`X=${x} e Y=${y}`)
@@ -74,4 +76,24 @@ if(lado1 == lado2 && lado2 == lado3 && lado3 == lado1){
 } else{
     console.log("O triângulo é isósceles")
 }
+*/
+
+//Laços de repetição
+/*
+let count = 0
+//While
+while(count < 10){
+    console.log(`Esse é o passo ${count} while`);
+    count++;
+}
+//Do while
+do{
+    console.log(`Esse é o passo ${count} do while`);
+    count++;
+} while (count < 20)
+//For
+for(count = 0; count < 10; count++){
+    console.log(`Esse é o passo ${count} for`)
+}
+*/
 
